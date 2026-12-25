@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Yo te elijo</title>
+<meta name="claude:search" content="Carta de amor interactiva a distancia en una noche de lluvia. Se abre un sobre dorado, se enciende un farol, se sacan razones de un frasco y se responde una pregunta.">
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600&family=Lora&display=swap" rel="stylesheet">
+<style>
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0);padding-bottom:env(safe-area-inset-bottom,0);--n:#14252f;--p:#fdf8ef;--t:#2b2a33;--r:#8a5a16;--o:#f2c14e}
+body{margin:0;background:var(--n);color:var(--p);font:17px/1.75 Lora,Georgia,serif;text-align:center}
+main{max-width:34rem;margin:auto;padding:24px 18px 60px;position:relative;z-index:1}
+h1,h2{font-family:'Dancing Script',cursive;color:var(--o);line-height:1.2}
+h1{font-size:2.8rem}h2{font-size:2rem;margin-top:56px}
+button{font:inherit;cursor:pointer;border:0;border-radius:30px;padding:12px 24px;background:var(--r);color:#fff}
+button:focus-visible,input:focus-visible{outline:3px solid var(--o)}
+#sobre{font-size:6rem;background:none}
+#carta[hidden]{display:none}
+.papel{background:var(--p);color:var(--t);text-align:left;padding:8px 22px;border-radius:6px;border-top:8px solid var(--r)}
+.esferas{display:flex;justify-content:center;gap:12px}
+.esferas button{width:64px;height:64px;padding:0;border-radius:50%;font-size:1.6rem}
+.cielo{display:flex;justify-content:space-between;font-size:2rem;transition:padding 1s}
+input{width:100%;accent-color:var(--o)}
+.f{position:fixed;top:-20px;pointer-events:none;animation:c linear forwards}
+@keyframes c{to{transform:translateY(110vh) rotate(360deg)}}
+@media(prefers-reduced-motion:reduce){.f{display:none}}
+body{background:radial-gradient(circle at 50% 0,#3a4a55,#14252f 45%,#0a1128) fixed}
+.luces{display:flex;justify-content:space-between;border-top:2px solid #6b8f71;margin-bottom:20px}
+.luces i{width:10px;height:15px;border-radius:50%;background:var(--o);box-shadow:0 0 12px 3px var(--o);animation:l 1.6s infinite alternate}
+.luces i:nth-child(even){background:#ff6b7a;box-shadow:0 0 12px 3px #ff6b7a;animation-delay:.8s}
+@keyframes l{to{opacity:.35}}
+h1{font-size:3.2rem;text-shadow:0 0 18px #f2c14e88}
+#sobre{display:block;position:relative;width:260px;height:170px;margin:36px auto;padding:0;border-radius:8px;background:#8a5a16;box-shadow:0 18px 40px #0008;overflow:hidden}
+#sobre::before{content:"";position:absolute;inset:0 0 45% 0;background:#b7832c;clip-path:polygon(0 0,100% 0,50% 100%)}
+#sobre::after{content:"💛";position:absolute;left:102px;top:66px;width:56px;height:56px;border-radius:50%;background:var(--o);color:#5c3a0a;font-size:1.8rem;line-height:56px}
+.papel{padding:20px 24px;border:0;border-radius:4px;background:var(--p);box-shadow:0 0 0 6px var(--p),0 0 0 8px var(--o),0 20px 45px #0009;line-height:1.9;animation:a 1.2s ease}
+.papel::before{content:"🌧️ 🏮 🌧️";display:block;text-align:center;font-size:1.5rem}
+.papel p:last-child{font:600 1.6rem/1.4 'Dancing Script',cursive;color:var(--r);text-align:right}
+@keyframes a{from{opacity:0;transform:translateY(40px)}}
+@media(prefers-reduced-motion:reduce){.papel,.luces i{animation:none}}
+</style>
+</head>
+<body>
+<main>
+<div class="luces" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+<h1>Yo te elijo</h1>
+<div id="inicio"><p>Hay algo guardado para ti</p><button id="sobre" aria-label="Abrir la carta"></button><p>Toca el sobre</p></div>
+<div id="carta" hidden>
+<div class="papel">
+<p>Mi amor dicen que si amas a alguien debes dejarlo ir</p>
+<p>Yo te digo que quiero quedarme si tú también quieres que me quede</p>
+<p>Sé que hay distancia y errores y heridas que podrían ser razones para rendirnos</p>
+<p>Pero cuando pienso en ti encuentro una razón más fuerte para intentarlo</p>
+<p>Hoy te elijo con la verdad por delante</p>
+<p>Elijo escucharte cuando algo te duela y no responder desde el enojo</p>
+<p>Elijo ganarme tu confianza poco a poco con hechos que puedas ver</p>
+<p>Elijo buscarte para saber cómo estuvo tu día y celebrar contigo cada pequeña alegría</p>
+<p>Elijo acompañarte cuando te sientas cansada aunque solo pueda hacerlo desde una llamada</p>
+<p>No quiero decidir por ti ni apresurar lo que tu corazón todavía necesita sanar</p>
+<p>Quiero que te quedes porque te sientes tranquila y no porque yo te lo pida</p>
+<p>Sueño con el día en que por fin pueda verte</p>
+<p>Quiero mirarte a los ojos y tomar tu mano y comprobar que cada kilómetro tuvo sentido</p>
+<p>No puedo prometerte una vida perfecta pero sí mis ganas de aprender y mejorar cada día</p>
+<p>Y quiero que sepas que siempre tendrás un lugar aquí conmigo</p>
+<p>Mientras tú quieras seguir aquí yo quiero seguir eligiéndote.</p>
+</div>
+<h2>Enciende nuestro farol</h2>
+<button id="farol" aria-label="Encender el farol" style="font-size:4rem;width:120px;height:120px;padding:0;border-radius:50%;background:none;filter:grayscale(1)">🏮</button>
+<p id="luz" aria-live="polite">Tócalo tres veces</p>
+<h2>El frasco de razones</h2>
+<button id="frasco">Sacar una razón 🫙</button>
+<p id="razon" aria-live="polite"></p>
+<h2>Una pregunta para ti</h2>
+<p>¿Quieres que sigamos intentándolo?</p>
+<button data-r="Gracias por elegirme. Voy a cuidar esta oportunidad 💛">Sí quiero</button>
+<button data-r="Está bien. Tómate tu tiempo que yo voy a respetarlo">Necesito tiempo</button>
+<p id="resp" aria-live="polite"></p>
+</div>
+</main>
+<script>
+const $=i=>document.getElementById(i);
+function cae(s){const e=document.createElement('span');e.className='f';e.textContent=s;e.style.left=Math.random()*95+'vw';e.style.animationDuration=4+Math.random()*5+'s';document.body.append(e);e.onanimationend=()=>e.remove()}
+const lluvia=s=>{for(let i=0;i<30;i++)setTimeout(()=>cae(s),i*60)};
+setInterval(()=>cae('💧'),500);
+$('sobre').onclick=()=>{$('inicio').hidden=true;$('carta').hidden=false;lluvia('💛')};
+let n=0,i=0;
+$('farol').onclick=e=>{n=Math.min(n+1,3);const f=e.currentTarget;f.style.filter=`grayscale(${1-n/3}) drop-shadow(0 0 ${n*12}px #f2c14e)`;$('luz').textContent=['Una lucecita','Ya casi','Así iluminas mis días'][n-1]};
+const R=['Porque hablar contigo me cambia el día','Porque quiero aprender a quererte mejor','Porque me ilusiona verte por primera vez','Porque contigo quiero un nuevo comienzo'];
+$('frasco').onclick=()=>{$('razon').textContent=R[i++%R.length]};
+document.querySelectorAll('[data-r]').forEach(b=>b.onclick=()=>{$('resp').textContent=b.dataset.r});
+</script>
+</body>
+</html>
